@@ -31,7 +31,7 @@ where you can keep learning and expanding your tech interests not directly relat
 But what I noticed on my skin, the thought patterns from work start translating to what once was your passion. You start 
 thinking about architecture, product, economy of it all, ... in whatever you build, and suddenly it's not fucking fun anymore, but you can't
 drop the thoughts since you are so trained over the years with same repetive day to day, and with professionally deformed mental
-model about software. And I noticed that in many peers, known or unknown.
+model about software that strips all the fun. And I noticed that in many peers, known or unknown.
 
 That is not a good or wanted behaviour. You don't have to apply anything to software when writing it for fun, of course you will
 apply some patterns you see fit, but don't think about anything in advance, don't think about architecture, don't think about
