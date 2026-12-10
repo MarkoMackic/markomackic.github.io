@@ -21,7 +21,7 @@ But all of the sudden, I don't really remember the turnaround point, it wasn't a
 I could observe the trend in my peers as well. The world of professional software development is not really
 fun, as it is work and there tends to be certain constraints which are just overhead to think about. 
 
-Right, so for someone who came into working on software as a profession from having just fun building it and learning,
+So for someone who came into working on software as a profession from having just fun building it and learning,
 the constraints and the managerial part of it, and the fact that most of the time you solve problems not 
 even interesting to you, it really kills the fun.
 
@@ -30,8 +30,8 @@ where you can keep learning and expanding your tech interests not directly relat
 
 But what I noticed on my skin, the thought patterns from work start translating to what once was your passion. You start 
 thinking about architecture, product, economy of it all, ... in whatever you build, and suddenly it's not fucking fun anymore, but you can't
-drop the thoughts since you are so trained over the years with same repetive day to day, and professionally deformed mental
-model about softwar. And I noticed that in many peers, known or unknown.
+drop the thoughts since you are so trained over the years with same repetive day to day, and with professionally deformed mental
+model about software. And I noticed that in many peers, known or unknown.
 
 That is not a good or wanted behaviour. You don't have to apply anything to software when writing it for fun, of course you will
 apply some patterns you see fit, but don't think about anything in advance, don't think about architecture, don't think about
